@@ -71,4 +71,6 @@ This profile deliberately leaves out claims that cannot be checked. It does not 
 
 ## License
 
-The text in this repository is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). See [LICENSE](LICENSE). The My Property name and website are not covered by this license.
+The documentation in this repository is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). The full legal text is in [LICENSE](LICENSE) and at https://creativecommons.org/licenses/by/4.0/legalcode.
+
+The My Property name, logo and trademarks are not licensed for reuse under CC BY 4.0 or any other license in this repository. Reuse of the text does not imply endorsement by or affiliation with My Property.
